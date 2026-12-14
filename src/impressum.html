@@ -35,10 +35,8 @@
         <li><a href="index.html#kontakt">Kontakt</a>
           <ul class="sub">
             <li><a href="impressum.html">Impressum</a></li>
-            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
           </ul>
         </li>
-        <li><a href="downloads.html">Downloads</a></li>
       </ul>
     </nav>
 
@@ -56,8 +54,6 @@
         <li><a href="index.html#ueber-mich">Über mich</a></li>
         <li><a href="index.html#kontakt">Kontakt</a></li>
         <li class="sub2"><a href="impressum.html">Impressum</a></li>
-        <li class="sub2"><a href="datenschutz.html">Datenschutzerklärung</a></li>
-        <li><a href="downloads.html">Downloads</a></li>
       </ul>
     </div>
   </div>
@@ -153,7 +149,7 @@ Deutschland</p>
 
 <footer class="footer">
   <div class="footer-in">
-    © Susanne Spitzer 2021 | Alle Rechte vorbehalten | <a href="impressum.html">IMPRESSUM</a> | <a href="datenschutz.html">DATENSCHUTZERKLÄRUNG</a>
+    © Susanne Spitzer <span data-copyright-year>2010–2026</span> | Alle Rechte vorbehalten | <a href="impressum.html">IMPRESSUM</a>
   </div>
 </footer>
 
@@ -173,6 +169,14 @@ Deutschland</p>
       btn.setAttribute('aria-expanded','false');
     });
   });
+})();
+
+(function(){
+  var els = document.querySelectorAll('[data-copyright-year]');
+  if(!els.length) return;
+  var now = new Date().getFullYear();
+  var year = now > 2026 ? now : 2026;
+  els.forEach(function(el){ el.textContent = '2010–' + year; });
 })();
 </script>
 

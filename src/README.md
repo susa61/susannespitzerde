@@ -1,5 +1,4 @@
 # susannespitzer.de — statischer Klon
-
 Reine HTML/CSS-Kopie der WordPress-Seite (Divi), ohne PHP, ohne Datenbank,
 ohne externe Dienste. Nur statische Dateien.
 
@@ -8,8 +7,6 @@ ohne externe Dienste. Nur statische Dateien.
 ```
 index.html          Startseite (One-Pager: Hero + 14 Sektionen)
 impressum.html      Impressum
-datenschutz.html    Datenschutzerklärung (inkl. statischem Cookie-Report)
-downloads.html      Passwortgeschützter Bereich (Formular, ohne Backend)
 styles.css          komplettes Stylesheet (Desktop 1440 + 980/767/480 Breakpoints)
 assets/fonts/       Open Sans 300–700, sol-pro 400–900, ETmodules (Icons)
 assets/img/         alle Bilder des Originals
@@ -27,12 +24,11 @@ also auch in einem Unterverzeichnis liegen.
 ## Was bewusst fehlt
 
 * Cookiebot: Banner und Einwilligungs-Logik entfernt (keine Cookies, keine
-  Drittanbieter). Der Cookie-Report auf `datenschutz.html` ist statisch
-  nachgebaut.
+  Drittanbieter). Der Cookie-Report auf `datenschutz.html` ist entfernt worden.
 * Google Analytics / gtag, Yoast-SEO-Ausgabe, Speculation-Rules-Prefetch.
-* WordPress-Formular-Handling: `downloads.html` zeigt das Passwort-Formular,
-  die Prüfung müsste bei Bedarf serverseitig (oder via Netlify/Cloudflare
-  Function) ergänzt werden.
+* Frühere Seiten `downloads.html` (Passwort-Formular ohne Backend) und
+  `datenschutz.html` wurden entfernt; Footer-Jahr wird per JavaScript auf
+  `2010–<aktuelles Jahr>` gesetzt (Fallback ohne JS: 2010–2026).
 * Schriftarten werden lokal ausgeliefert – keine Requests zu Google/Typekit.
 
 ## Nachgebaut mit

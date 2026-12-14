@@ -329,7 +329,7 @@ section{scroll-margin-top:110px}
 
 
 /* ==========================================================================
-   Sub pages (Impressum / Datenschutz / Downloads)
+   Sub page (Impressum)
    ========================================================================== */
 .page{padding:100px 0 54px}
 .page-in{width:80%;max-width:1080px;margin:0 auto;padding:27px 0}
@@ -349,45 +349,6 @@ section{scroll-margin-top:110px}
 .page-body>:last-child{margin-bottom:0}
 .page-body ul{margin:0;padding:0 0 14px 14px;line-height:26px;list-style:disc}
 .page-body li{margin:0;padding:0}
-
-/* cookie declaration (static copy of the Cookiebot block) ----------------- */
-.page-body .cdecl{padding:0 0 14px}
-.page-body p.cdecl-lead,.page-body p.cdecl-intro{padding:0 0 14px;margin:0 0 14px}
-.page-body .cdecl-updated{padding:0;margin:0 0 14px}
-.page-body .cdecl-panel{margin:18px 0 0}
-.page-body .cdecl-type{display:block;margin:12px 0;padding:8px 8px 0;border:1px solid #333;vertical-align:top}
-.page-body p.cdecl-h{padding:0 0 14px;margin:0;font-weight:700}
-.page-body p.cdecl-desc{padding:0;margin:2px 0 16px}
-.page-body .cdecl-table{table-layout:fixed;width:100%;border-collapse:collapse;border-spacing:0;margin:0 0 15px;padding:0;border:0;font:inherit;vertical-align:baseline}
-.cdecl-th{font-weight:700;border-bottom:1px solid #777;text-align:left;padding:9px 24px;overflow:visible;overflow-wrap:anywhere;hyphens:auto}
-.cdecl-td{text-overflow:ellipsis;word-wrap:break-word;border-bottom:1px solid #777;border-top:1px solid #eee;vertical-align:top;padding:6px 24.5px}
-@media all and (max-width:600px){
-  .cdecl-table tr td:nth-child(n+5),.cdecl-table tr th:nth-child(n+5),.cdecl-table colgroup col:nth-child(n+5){display:none}
-  .cdecl-th{padding:9px 24.5px}
-}
-
-/* protected downloads page ------------------------------------------------ */
-.page-dat{padding-top:101px}
-.page-pw{padding:54px 0;margin-top:20px}
-.pw p{margin:0}
-.pw .pw-lead{padding-bottom:0}
-.pw .pw-field{padding:0 0 14px}
-.pw .pw-submit{padding:0}
-.pw label{display:none}
-.page-pw .page-in{padding:0}
-.page-pw h1{font-family:"Open Sans",Arial,sans-serif;font-weight:500;font-size:30px;line-height:30px}
-.pw input[type=password]{
-  display:block;width:100%;box-sizing:border-box;
-  padding:16px;border:0;background:#eee;color:#999;
-  font-family:inherit;font-size:14px
-}
-.pw .pw-submit{text-align:right}
-.btn-submit{
-  margin-top:8px;padding:6px 20px;border:2px solid var(--pink);background:#fff;
-  color:var(--pink);font-family:inherit;font-size:20px;line-height:34px;font-weight:500;
-  cursor:pointer
-}
-.btn-submit:hover{background:rgba(0,0,0,.05)}
 
 /* ==========================================================================
    Tablet  ≤ 980px
@@ -503,12 +464,9 @@ section{scroll-margin-top:110px}
   .s11{--g2:95%}
   .s13{--g2:100%}
 
-  /* sub pages ------------------------------------------------------------- */
+  /* sub page -------------------------------------------------------------- */
   .page{padding:100px 0 50px}
-  .page-dat{padding-top:101px}
   .page-in{padding:30px 0}
-  .page-pw{padding:50px 0;margin-top:0}
-  .page-pw .page-in{width:auto;padding:0}
 }
 
 /* ==========================================================================
