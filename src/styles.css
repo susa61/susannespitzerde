@@ -563,31 +563,6 @@ section {
   color: #fff;
 }
 
-/* legal / cookie line ----------------------------------------------------- */
-.legal-row {
-  display: flex;
-  align-items: flex-start;
-  width: 80%;
-  max-width: 1080px;
-  height: 55px;
-  margin: 0 auto;
-  padding: 27px 0;
-  font-size: 14px;
-  line-height: 23.8px;
-  overflow: visible;
-}
-.legal-row .fill {
-  flex: 1 1 auto;
-}
-.legal-row .cookies {
-  text-align: right;
-  white-space: nowrap;
-}
-.legal-row .cookies a {
-  color: var(--pink);
-  margin-left: 6px;
-}
-
 /* ==========================================================================
    Section colours / gradients
    ========================================================================== */
@@ -1002,17 +977,6 @@ section {
     padding: 30px;
   }
 
-  /* legal line ------------------------------------------------------------ */
-  .legal-row {
-    width: 80%;
-    height: 61px;
-    padding: 30px 0;
-  }
-  .legal-row .cookies {
-    text-align: left;
-    white-space: normal;
-  }
-
   /* offsets --------------------------------------------------------------- */
   .row-off-110 {
     margin-top: 110px;
@@ -1164,9 +1128,6 @@ section {
     margin-top: 139px;
   }
 
-  .legal-row {
-    padding: 30px 10px;
-  }
   .row-off-139 {
     margin-top: 110px;
   }
