@@ -1,11 +1,12 @@
 # susannespitzer.de — statischer Klon
+
 Reine HTML/CSS-Kopie der WordPress-Seite (Divi), ohne PHP, ohne Datenbank,
 ohne externe Dienste. Nur statische Dateien.
 
 ## Dateien
 
-```
-index.html          Startseite (One-Pager: Hero + 14 Sektionen)
+```text
+index.html          Startseite (One-Pager: Hero + Sektionen)
 impressum.html      Impressum
 styles.css          komplettes Stylesheet (Desktop 1440 + 980/767/480 Breakpoints)
 assets/fonts/       Open Sans 300–700, sol-pro 400–900, ETmodules (Icons)
