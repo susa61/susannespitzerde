@@ -49,4 +49,3 @@ Genauer Tech-Stack für Interessierte:
 * und Inference-Provider diesmal [LithosAI](https://www.lithosai.com/) (anstelle des üblicheren [OpenRouter](https://openrouter.ai/)),
 * mit DeepSeek V4.1 Flash, Varianten von Mitte Oktober und Mitte Dezember 2026 ([1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) und [1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214))
 
-
