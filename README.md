@@ -38,3 +38,15 @@ Layout-Messwerte (Sektions-, Reihen-, Spalten- und Modulgeometrie,
 Schriftmetriken, Abstände) wurden direkt am Original bei 1440/980/768/480 px
 per DevTools-Protokoll abgenommen und in `styles.css` nachgebildet.
 Seitenhöhen weichen über alle vier Breiten um höchstens ±2 px vom Original ab.
+
+Die statische Seite wurde im Dezember 2026 vom Modell `DeepSeek V4.1 Flash`
+für unter einen Euro Kosten anhand des PHP-/WordPress-Originals nachgebaut.
+
+Genauer Tech-Stack für Interessierte:
+
+* Harness-GUI-Wrapper [T3 Code](https://t3.codes),
+* Agent-Harness [Pi](https://pi.dev),
+* und Inference-Provider diesmal [LithosAI](https://www.lithosai.com/) (anstelle des üblicheren [OpenRouter](https://openrouter.ai/)),
+* mit DeepSeek V4.1 Flash, Varianten von Mitte Oktober und Mitte Dezember 2026 ([1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) und [1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214))
+
+
